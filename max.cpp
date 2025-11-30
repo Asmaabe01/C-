@@ -17,4 +17,6 @@ int main()
 	 
 		
 	cout<<"The max is: "<<max<<endl;
+
+	return 0;
 }
